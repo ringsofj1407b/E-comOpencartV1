@@ -1,0 +1,50 @@
+16:25:31.764 [main] INFO  testCase.TC_002_LoginDDT.verify_LoginTest(TC_002_LoginDDT.java:22)oggger - **** Execution of TC002 has Started ****
+16:25:42.429 [main] INFO  testCase.TC_002_LoginDDT.verify_LoginTest(TC_002_LoginDDT.java:22)oggger - **** Execution of TC002 has Started ****
+16:25:53.452 [main] INFO  testCase.TC_002_LoginDDT.verify_LoginTest(TC_002_LoginDDT.java:22)oggger - **** Execution of TC002 has Started ****
+16:25:54.944 [main] INFO  testCase.TC_002_LoginDDT.verify_LoginTest(TC_002_LoginDDT.java:67)oggger - **** Execution of TC002 is Completed****
+16:25:54.949 [main] INFO  testCase.TC_002_LoginDDT.verify_LoginTest(TC_002_LoginDDT.java:22)oggger - **** Execution of TC002 has Started ****
+16:26:06.151 [main] INFO  testCase.TC_002_LoginDDT.verify_LoginTest(TC_002_LoginDDT.java:22)oggger - **** Execution of TC002 has Started ****
+16:54:04.528 [main] INFO  org.testng.log4testng.Logger.info(Logger.java:112)oggger - [TestNG] Running:
+  C:\Users\Admin\eclipse-workspace\E-comOpencartV1\groups.xml
+
+16:54:35.480 [main] INFO  org.testng.log4testng.Logger.info(Logger.java:112)oggger - [TestNG] Running:
+  C:\Users\Admin\eclipse-workspace\E-comOpencartV1\groups.xml
+
+16:55:39.604 [main] INFO  org.testng.log4testng.Logger.info(Logger.java:112)oggger - [TestNG] Running:
+  C:\Users\Admin\eclipse-workspace\E-comOpencartV1\groups.xml
+
+16:55:44.812 [main] INFO  testCase.TC001_AccountRegistrationTest.verifyAcc_Registration(TC001_AccountRegistrationTest.java:16)oggger - ####### TC001 Execution have started #######
+16:56:16.677 [main] INFO  org.testng.log4testng.Logger.info(Logger.java:112)oggger - [TestNG] Running:
+  C:\Users\Admin\eclipse-workspace\E-comOpencartV1\groups.xml
+
+16:56:19.313 [main] INFO  testCase.TC_002_LoginTest.verify_LoginTest(TC_002_LoginTest.java:18)oggger - **** Execution of TC002 has Started ****
+16:56:20.812 [main] INFO  testCase.TC_002_LoginTest.verify_LoginTest(TC_002_LoginTest.java:32)oggger - Test Case 002 Passed
+16:56:50.812 [main] INFO  org.testng.log4testng.Logger.info(Logger.java:112)oggger - [TestNG] Running:
+  C:\Users\Admin\eclipse-workspace\E-comOpencartV1\groups.xml
+
+16:56:53.268 [main] INFO  testCase.TC_002_LoginTest.verify_LoginTest(TC_002_LoginTest.java:18)oggger - **** Execution of TC002 has Started ****
+16:56:54.698 [main] INFO  testCase.TC_002_LoginTest.verify_LoginTest(TC_002_LoginTest.java:32)oggger - Test Case 002 Passed
+16:56:57.187 [main] INFO  testCase.TC001_AccountRegistrationTest.verifyAcc_Registration(TC001_AccountRegistrationTest.java:16)oggger - ####### TC001 Execution have started #######
+16:57:29.465 [main] INFO  org.testng.log4testng.Logger.info(Logger.java:112)oggger - [TestNG] Running:
+  C:\Users\Admin\eclipse-workspace\E-comOpencartV1\groups.xml
+
+16:57:32.214 [main] INFO  testCase.TC_002_LoginTest.verify_LoginTest(TC_002_LoginTest.java:18)oggger - **** Execution of TC002 has Started ****
+16:57:33.784 [main] INFO  testCase.TC_002_LoginTest.verify_LoginTest(TC_002_LoginTest.java:32)oggger - Test Case 002 Passed
+16:57:35.789 [main] INFO  testCase.TC001_AccountRegistrationTest.verifyAcc_Registration(TC001_AccountRegistrationTest.java:16)oggger - ####### TC001 Execution have started #######
+16:58:03.778 [main] INFO  org.testng.log4testng.Logger.info(Logger.java:112)oggger - [TestNG] Running:
+  C:\Users\Admin\eclipse-workspace\E-comOpencartV1\groups.xml
+
+16:58:08.478 [main] INFO  testCase.TC_002_LoginDDT.verify_LoginTest(TC_002_LoginDDT.java:22)oggger - **** Execution of TC002 has Started ****
+16:58:10.288 [main] INFO  testCase.TC_002_LoginDDT.verify_LoginTest(TC_002_LoginDDT.java:67)oggger - **** Execution of TC002 is Completed****
+16:58:10.299 [main] INFO  testCase.TC_002_LoginDDT.verify_LoginTest(TC_002_LoginDDT.java:22)oggger - **** Execution of TC002 has Started ****
+16:58:20.880 [main] INFO  testCase.TC_002_LoginDDT.verify_LoginTest(TC_002_LoginDDT.java:22)oggger - **** Execution of TC002 has Started ****
+16:58:31.478 [main] INFO  testCase.TC_002_LoginDDT.verify_LoginTest(TC_002_LoginDDT.java:22)oggger - **** Execution of TC002 has Started ****
+16:58:33.166 [main] INFO  testCase.TC_002_LoginDDT.verify_LoginTest(TC_002_LoginDDT.java:67)oggger - **** Execution of TC002 is Completed****
+16:58:33.171 [main] INFO  testCase.TC_002_LoginDDT.verify_LoginTest(TC_002_LoginDDT.java:22)oggger - **** Execution of TC002 has Started ****
+16:58:43.730 [main] INFO  testCase.TC_002_LoginDDT.verify_LoginTest(TC_002_LoginDDT.java:22)oggger - **** Execution of TC002 has Started ****
+16:58:57.412 [main] INFO  testCase.TC_002_LoginTest.verify_LoginTest(TC_002_LoginTest.java:18)oggger - **** Execution of TC002 has Started ****
+16:58:58.914 [main] INFO  testCase.TC_002_LoginTest.verify_LoginTest(TC_002_LoginTest.java:32)oggger - Test Case 002 Passed
+16:59:00.564 [main] INFO  testCase.TC001_AccountRegistrationTest.verifyAcc_Registration(TC001_AccountRegistrationTest.java:16)oggger - ####### TC001 Execution have started #######
+19:31:03.417 [main] INFO  org.testng.log4testng.Logger.info(Logger.java:112)oggger - [TestNG] Running:
+  C:\Users\Admin\eclipse-workspace\E-comOpencartV1\groups.xml
+

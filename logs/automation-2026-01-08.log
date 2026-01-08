@@ -1,0 +1,43 @@
+19:31:43.435 [TestNG-tests-1] INFO  testCase.TC001_AccountRegistrationTest.verifyAcc_Registration(TC001_AccountRegistrationTest.java:16)oggger - ####### TC001 Execution have started #######
+19:31:47.391 [TestNG-tests-1] INFO  testCase.TC_002_LoginTest.verify_LoginTest(TC_002_LoginTest.java:18)oggger - **** Execution of TC002 has Started ****
+19:31:49.526 [TestNG-tests-1] INFO  testCase.TC_002_LoginTest.verify_LoginTest(TC_002_LoginTest.java:32)oggger - Test Case 002 Passed
+19:32:46.945 [main] INFO  org.testng.log4testng.Logger.info(Logger.java:112)oggger - [TestNG] Running:
+  C:\Users\Admin\eclipse-workspace\E-comOpencartV1\master.xml
+
+19:32:50.150 [TestNG-tests-1] INFO  testCase.TC001_AccountRegistrationTest.verifyAcc_Registration(TC001_AccountRegistrationTest.java:16)oggger - ####### TC001 Execution have started #######
+19:32:54.007 [TestNG-tests-2] INFO  testCase.TC001_AccountRegistrationTest.verifyAcc_Registration(TC001_AccountRegistrationTest.java:16)oggger - ####### TC001 Execution have started #######
+19:32:57.668 [TestNG-tests-1] INFO  testCase.TC_002_LoginTest.verify_LoginTest(TC_002_LoginTest.java:18)oggger - **** Execution of TC002 has Started ****
+19:32:58.223 [TestNG-tests-2] INFO  testCase.TC_002_LoginTest.verify_LoginTest(TC_002_LoginTest.java:18)oggger - **** Execution of TC002 has Started ****
+19:33:53.244 [main] INFO  org.testng.log4testng.Logger.info(Logger.java:112)oggger - [TestNG] Running:
+  C:\Users\Admin\eclipse-workspace\E-comOpencartV1\master.xml
+
+19:33:58.120 [TestNG-tests-1] INFO  testCase.TC001_AccountRegistrationTest.verifyAcc_Registration(TC001_AccountRegistrationTest.java:16)oggger - ####### TC001 Execution have started #######
+19:34:03.500 [TestNG-tests-2] INFO  testCase.TC001_AccountRegistrationTest.verifyAcc_Registration(TC001_AccountRegistrationTest.java:16)oggger - ####### TC001 Execution have started #######
+19:34:03.976 [TestNG-tests-1] INFO  testCase.TC_002_LoginTest.verify_LoginTest(TC_002_LoginTest.java:18)oggger - **** Execution of TC002 has Started ****
+19:34:27.478 [TestNG-tests-2] INFO  testCase.TC_002_LoginTest.verify_LoginTest(TC_002_LoginTest.java:18)oggger - **** Execution of TC002 has Started ****
+19:34:29.042 [TestNG-tests-2] INFO  testCase.TC_002_LoginTest.verify_LoginTest(TC_002_LoginTest.java:32)oggger - Test Case 002 Passed
+18:36:21.453 [main] INFO  org.testng.log4testng.Logger.info(Logger.java:112)oggger - [TestNG] Running:
+  C:\Users\Admin\eclipse-workspace\E-comOpencartV1\master.xml
+
+18:36:52.842 [main] INFO  org.testng.log4testng.Logger.info(Logger.java:112)oggger - [TestNG] Running:
+  C:\Users\Admin\eclipse-workspace\E-comOpencartV1\master.xml
+
+18:38:05.931 [main] INFO  org.testng.log4testng.Logger.info(Logger.java:112)oggger - [TestNG] Running:
+  C:\Users\Admin\eclipse-workspace\E-comOpencartV1\master.xml
+
+18:38:11.267 [main] INFO  testCase.TC001_AccountRegistrationTest.verifyAcc_Registration(TC001_AccountRegistrationTest.java:16)oggger - ####### TC001 Execution have started #######
+18:38:15.656 [main] INFO  testCase.TC_002_LoginTest.verify_LoginTest(TC_002_LoginTest.java:18)oggger - **** Execution of TC002 has Started ****
+18:38:17.236 [main] INFO  testCase.TC_002_LoginTest.verify_LoginTest(TC_002_LoginTest.java:32)oggger - Test Case 002 Passed
+18:38:17.320 [main] INFO  testCase.TC001_AccountRegistrationTest.verifyAcc_Registration(TC001_AccountRegistrationTest.java:16)oggger - ####### TC001 Execution have started #######
+18:38:17.339 [main] INFO  testCase.TC_002_LoginTest.verify_LoginTest(TC_002_LoginTest.java:18)oggger - **** Execution of TC002 has Started ****
+18:40:23.173 [main] INFO  org.testng.log4testng.Logger.info(Logger.java:112)oggger - [TestNG] Running:
+  C:\Users\Admin\eclipse-workspace\E-comOpencartV1\master.xml
+
+18:40:28.766 [main] INFO  testCase.TC001_AccountRegistrationTest.verifyAcc_Registration(TC001_AccountRegistrationTest.java:16)oggger - ####### TC001 Execution have started #######
+18:40:33.961 [main] INFO  testCase.TC_002_LoginTest.verify_LoginTest(TC_002_LoginTest.java:18)oggger - **** Execution of TC002 has Started ****
+18:40:36.403 [main] INFO  testCase.TC_002_LoginTest.verify_LoginTest(TC_002_LoginTest.java:32)oggger - Test Case 002 Passed
+18:40:45.751 [main] INFO  testCase.TC001_AccountRegistrationTest.verifyAcc_Registration(TC001_AccountRegistrationTest.java:16)oggger - ####### TC001 Execution have started #######
+18:40:55.092 [main] INFO  testCase.TC_002_LoginTest.verify_LoginTest(TC_002_LoginTest.java:18)oggger - **** Execution of TC002 has Started ****
+18:40:58.885 [main] INFO  testCase.TC_002_LoginTest.verify_LoginTest(TC_002_LoginTest.java:32)oggger - Test Case 002 Passed
+18:46:43.825 [main] INFO  testCase.TC001_AccountRegistrationTest.verifyAcc_Registration(TC001_AccountRegistrationTest.java:16)oggger - ####### TC001 Execution have started #######
+18:46:48.657 [main] INFO  testCase.TC_002_LoginTest.verify_LoginTest(TC_002_LoginTest.java:18)oggger - **** Execution of TC002 has Started ****
